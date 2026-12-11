@@ -1,9 +1,9 @@
 module github.com/crtsh/ctloglists
 
-go 1.26.0
+go 1.26.6
 
 require (
-	github.com/google/certificate-transparency-go v1.4.0
+	github.com/google/certificate-transparency-go v1.5.0
 	software.sslmate.com/src/certspotter v0.26.2
 )
 
