@@ -4,11 +4,11 @@ go 1.26.6
 
 require (
 	github.com/google/certificate-transparency-go v1.5.0
-	software.sslmate.com/src/certspotter v0.26.2
+	software.sslmate.com/src/certspotter v0.26.4
 )
 
 require (
 	github.com/go-logr/logr v1.4.4 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 )
