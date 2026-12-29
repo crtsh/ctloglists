@@ -1,7 +1,7 @@
 {
   "is_all_logs": true,
-  "version": "98.7",
-  "log_list_timestamp": "2026-11-26T13:43:35Z",
+  "version": "105.3",
+  "log_list_timestamp": "2026-12-28T13:41:29Z",
   "operators": [
     {
       "name": "Google",
@@ -642,8 +642,8 @@
             "readonly": {
               "timestamp": "2025-09-18T17:20:00Z",
               "final_tree_head": {
-                "sha256_root_hash": "HWG3vP/FX6JRs5yyXDfrNoUA7D6TZAib9ZE2Llno0II=",
-                "tree_size": 68732791
+                "sha256_root_hash": "2H+fkyQkapPtDSgCZVAHUD6GShHJn0C/f0TPS1U3GcE=",
+                "tree_size": 68732793
               }
             }
           },
@@ -834,8 +834,8 @@
           "monitoring_url": "https://monument2027h1.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -852,8 +852,8 @@
           "monitoring_url": "https://monument2027h2.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -870,8 +870,8 @@
           "monitoring_url": "https://monument2028h1.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -888,8 +888,8 @@
           "monitoring_url": "https://monument2028h2.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -906,8 +906,8 @@
           "monitoring_url": "https://statue2027h1.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -924,8 +924,8 @@
           "monitoring_url": "https://statue2027h2.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -942,8 +942,8 @@
           "monitoring_url": "https://statue2028h1.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -960,8 +960,8 @@
           "monitoring_url": "https://statue2028h2.mon.ct.sectigo.com/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1096,8 +1096,8 @@
           "monitoring_url": "https://mon.sycamore.ct.letsencrypt.org/2026h2/",
           "mmd": 60,
           "state": {
-            "usable": {
-              "timestamp": "2025-11-27T03:00:00Z"
+            "rejected": {
+              "timestamp": "2026-12-24T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1168,8 +1168,8 @@
           "monitoring_url": "https://mon.willow.ct.letsencrypt.org/2026h2/",
           "mmd": 60,
           "state": {
-            "usable": {
-              "timestamp": "2025-11-27T03:00:00Z"
+            "rejected": {
+              "timestamp": "2026-12-23T13:45:00Z"
             }
           },
           "temporal_interval": {
@@ -1222,8 +1222,8 @@
           "monitoring_url": "https://mon.sycamore.ct.letsencrypt.org/2028h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1240,8 +1240,8 @@
           "monitoring_url": "https://mon.sycamore.ct.letsencrypt.org/2028h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1258,8 +1258,8 @@
           "monitoring_url": "https://mon.willow.ct.letsencrypt.org/2028h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1276,8 +1276,8 @@
           "monitoring_url": "https://mon.willow.ct.letsencrypt.org/2028h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-14T13:50:00Z"
+            "usable": {
+              "timestamp": "2026-12-25T13:40:00Z"
             }
           },
           "temporal_interval": {
@@ -1896,7 +1896,7 @@
             "start_inclusive": "2026-07-01T00:00:00Z",
             "end_exclusive": "2027-01-01T00:00:00Z"
           },
-          "log_type": "monitoring_only"
+          "log_type": "test"
         },
         {
           "name": "ipng_rennet2027h1",
@@ -1910,7 +1910,7 @@
             "start_inclusive": "2027-01-01T00:00:00Z",
             "end_exclusive": "2027-07-01T00:00:00Z"
           },
-          "log_type": "monitoring_only"
+          "log_type": "test"
         },
         {
           "name": "ipng_rennet2027h2",
@@ -1924,7 +1924,7 @@
             "start_inclusive": "2027-07-01T00:00:00Z",
             "end_exclusive": "2028-01-01T00:00:00Z"
           },
-          "log_type": "monitoring_only"
+          "log_type": "test"
         },
         {
           "name": "ipng_lipase2026h1",
@@ -1952,7 +1952,7 @@
             "start_inclusive": "2026-07-01T00:00:00Z",
             "end_exclusive": "2027-01-01T00:00:00Z"
           },
-          "log_type": "monitoring_only"
+          "log_type": "test"
         },
         {
           "name": "ipng_lipase2027h1",
@@ -1966,7 +1966,7 @@
             "start_inclusive": "2027-01-01T00:00:00Z",
             "end_exclusive": "2027-07-01T00:00:00Z"
           },
-          "log_type": "monitoring_only"
+          "log_type": "test"
         },
         {
           "name": "ipng_lipase2027h2",
@@ -1980,7 +1980,7 @@
             "start_inclusive": "2027-07-01T00:00:00Z",
             "end_exclusive": "2028-01-01T00:00:00Z"
           },
-          "log_type": "monitoring_only"
+          "log_type": "test"
         },
         {
           "name": "ipng_halloumi2026h1",
@@ -2272,8 +2272,8 @@
           "monitoring_url": "https://eszigno2026h2.mon.ct.e-szigno.hu/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-22T13:45:00Z"
+            "usable": {
+              "timestamp": "2026-12-03T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2290,8 +2290,8 @@
           "monitoring_url": "https://eszigno2027h1.mon.ct.e-szigno.hu/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-22T13:45:00Z"
+            "usable": {
+              "timestamp": "2026-12-03T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2308,8 +2308,8 @@
           "monitoring_url": "https://eszigno2027h2.mon.ct.e-szigno.hu/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-22T13:45:00Z"
+            "usable": {
+              "timestamp": "2026-12-03T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2326,8 +2326,8 @@
           "monitoring_url": "https://eszigno2028h1.mon.ct.e-szigno.hu/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-22T13:45:00Z"
+            "usable": {
+              "timestamp": "2026-12-03T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2344,8 +2344,8 @@
           "monitoring_url": "https://eszigno2028h2.mon.ct.e-szigno.hu/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-22T13:45:00Z"
+            "usable": {
+              "timestamp": "2026-12-03T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2371,8 +2371,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2026h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2389,8 +2389,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2027h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2407,8 +2407,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2027h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2425,8 +2425,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2028h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2443,8 +2443,8 @@
           "monitoring_url": "https://ct-log-api.godaddy.com/aquamarine2028h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-09-30T13:40:00Z"
+            "usable": {
+              "timestamp": "2026-12-10T13:50:00Z"
             }
           },
           "temporal_interval": {
@@ -2470,8 +2470,8 @@
           "monitoring_url": "https://selene.mon.ct.harica.eu/selene2027h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-13T13:55:00Z"
+            "usable": {
+              "timestamp": "2026-12-23T14:05:00Z"
             }
           },
           "temporal_interval": {
@@ -2488,8 +2488,8 @@
           "monitoring_url": "https://selene.mon.ct.harica.eu/selene2027h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-13T13:55:00Z"
+            "usable": {
+              "timestamp": "2026-12-23T14:05:00Z"
             }
           },
           "temporal_interval": {
@@ -2506,8 +2506,8 @@
           "monitoring_url": "https://selene.mon.ct.harica.eu/selene2028h1/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-13T13:55:00Z"
+            "usable": {
+              "timestamp": "2026-12-23T14:05:00Z"
             }
           },
           "temporal_interval": {
@@ -2524,8 +2524,8 @@
           "monitoring_url": "https://selene.mon.ct.harica.eu/selene2028h2/",
           "mmd": 60,
           "state": {
-            "qualified": {
-              "timestamp": "2026-10-13T13:55:00Z"
+            "usable": {
+              "timestamp": "2026-12-23T14:05:00Z"
             }
           },
           "temporal_interval": {
@@ -2730,6 +2730,159 @@
           "state": {
             "rejected": {
               "timestamp": "2026-11-24T16:00:00Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2028-07-01T00:00:00Z",
+            "end_exclusive": "2029-01-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sheca_xuhui2027h1",
+          "description": "SHECA Xuhui2027h1",
+          "log_id": "+RCtkkjO+gbIYcBDpWtIXH0wPmCX8DpDwu+WRLbI4f0=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEzN5kvInXz9Kc+K94MGGymBuiZXDDJ+mM7WexWHQc4fvHLIRZ2fUdYHP04yW1I9ffRTbri1/hAUsmlOuUWisJWQ==",
+          "submission_url": "https://ct-2027h1-sunlight-v2.sheca.com/",
+          "monitoring_url": "https://ct-2027h1-bucket-v2.sheca.com/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-04T13:35:15Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2027-01-01T00:00:00Z",
+            "end_exclusive": "2027-07-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sheca_xuhui2027h2",
+          "description": "SHECA Xuhui2027h2",
+          "log_id": "0M/eLFpfe4p5o4Ktgmjeipcfnz2VCxMKaLGGaMhwOCo=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEAlZ4njBMfR+/god6W9N/IArNB/J5BXPzsir/70EP2c1i6EncsIfBDQKOn+UD7esgyjRNTOQi86b4OgfsVD3NSQ==",
+          "submission_url": "https://ct-2027h2-sunlight-v2.sheca.com/",
+          "monitoring_url": "https://ct-2027h2-bucket-v2.sheca.com/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-04T13:35:15Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2027-07-01T00:00:00Z",
+            "end_exclusive": "2028-01-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sheca_jingan2028h1",
+          "description": "SHECA Jingan2028h1",
+          "log_id": "i3TSu/f9SyQlbD4+zUdZTiUi76iW8s97Ekq3d5ImhzM=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEFpu/2lLldSPR12mjlnwXiAycagc6u8H53lMuLj7mnCFFnw8E+SLaVBiZ2lLQPeq4ECoRJQEHezYi+9DINjb6rw==",
+          "submission_url": "https://ct-2028h1-sunlight-v2.sheca.com/",
+          "monitoring_url": "https://ct-2028h1-bucket-v2.sheca.com/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-04T13:35:15Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2028-01-01T00:00:00Z",
+            "end_exclusive": "2028-07-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sheca_jingan2028h2",
+          "description": "SHECA Jingan2028h2",
+          "log_id": "ciE4T7qC8VrsJqxN49ajavzCJDltgdsSwhR7fx3ICME=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEYfwR1z68zB47SH0AKPS7+hFFLfnvF1XMK5bh1H65Im/BXjOe5fMs2ZICbHTF8HKeVg4/brOZM7JFeSKsTtyORA==",
+          "submission_url": "https://ct-2028h2-sunlight-v2.sheca.com/",
+          "monitoring_url": "https://ct-2028h2-bucket-v2.sheca.com/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-04T13:35:15Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2028-07-01T00:00:00Z",
+            "end_exclusive": "2029-01-01T00:00:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SSL.com",
+      "email": [
+        "ctlogs@ssl.com"
+      ],
+      "logs": [],
+      "tiled_logs": [
+        {
+          "name": "sslcom_apollo2027h1",
+          "description": "SSL.com Apollo2027h1",
+          "log_id": "bVLqboyjva5WKR2XpjBVWj1RTSOX0b7TBDE1kdclJz8=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEheHl9fk96mWRtpdnHJl9AuBX9JoCCCbCeNaieRvr2gedrBm6GkwFwR/l1xowqmh92Uh/J13p4whgNiNYI2ni9w==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2027h1/",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2027h1/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-01T13:42:17Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2027-01-01T00:00:00Z",
+            "end_exclusive": "2027-07-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sslcom_apollo2027h2",
+          "description": "SSL.com Apollo2027h2",
+          "log_id": "Ub+Wl0hsGOo8dux9utzJxIvbrWyaN89zxMWtUWb/2gU=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEWksEJFuR9SQAulvRyoGynpq7Vidve53F0H33JnAyX5pro0oND6wAW9Nkn2kSY+deJmR/gm1Gg2n0OAVSs5vfsg==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2027h2/",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2027h2/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-01T13:42:17Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2027-07-01T00:00:00Z",
+            "end_exclusive": "2028-01-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sslcom_apollo2028h1",
+          "description": "SSL.com Apollo2028h1",
+          "log_id": "RbLWUBLpjLFRPD6Qlm16X5G3wqnso3OO6GIER4BHjaU=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOG/kpuR9Vqy5AsdFem8e31vn9xpgQZ8VsMlIjF7BnLIM+yR1dn1Z59MurXTQo/hKuoLcJ5rlmEGNqNyFPES7MQ==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2028h1/",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2028h1/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-01T13:42:17Z"
+            }
+          },
+          "temporal_interval": {
+            "start_inclusive": "2028-01-01T00:00:00Z",
+            "end_exclusive": "2028-07-01T00:00:00Z"
+          }
+        },
+        {
+          "name": "sslcom_apollo2028h2",
+          "description": "SSL.com Apollo2028h2",
+          "log_id": "7UHICbnwnTEQRj4kGrXcpoOKtC8zO3b6BixxT5muFqo=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEXxK5dQrpRvs67Ht4U/WPXDeEwUw6KlmjF7JxvIkbsFUjGghsGrrlVq3SD2F3SVxJFZAHNoVU7g2zz61ygzaPtg==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2028h2/",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2028h2/",
+          "mmd": 60,
+          "state": {
+            "pending": {
+              "timestamp": "2026-12-01T13:42:17Z"
             }
           },
           "temporal_interval": {

@@ -3652,6 +3652,30 @@
           }
         },
         {
+          "description": "Jingan 2028h1",
+          "log_id": "i3TSu/f9SyQlbD4+zUdZTiUi76iW8s97Ekq3d5ImhzM=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEFpu/2lLldSPR12mjlnwXiAycagc6u8H53lMuLj7mnCFFnw8E+SLaVBiZ2lLQPeq4ECoRJQEHezYi+9DINjb6rw==",
+          "submission_url": "https://ct-2028h1-sunlight-v2.sheca.com",
+          "monitoring_url": "https://ct-2028h1-bucket-v2.sheca.com",
+          "mmd": 60,
+          "temporal_interval": {
+            "start_inclusive": "2028-01-01T00:00:00Z",
+            "end_exclusive": "2028-07-01T00:00:00Z"
+          }
+        },
+        {
+          "description": "Jingan 2028h2",
+          "log_id": "ciE4T7qC8VrsJqxN49ajavzCJDltgdsSwhR7fx3ICME=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEYfwR1z68zB47SH0AKPS7+hFFLfnvF1XMK5bh1H65Im/BXjOe5fMs2ZICbHTF8HKeVg4/brOZM7JFeSKsTtyORA==",
+          "submission_url": "https://ct-2028h2-sunlight-v2.sheca.com",
+          "monitoring_url": "https://ct-2028h2-bucket-v2.sheca.com",
+          "mmd": 60,
+          "temporal_interval": {
+            "start_inclusive": "2028-07-01T00:00:00Z",
+            "end_exclusive": "2029-01-01T00:00:00Z"
+          }
+        },
+        {
           "description": "Pudong 2028h1",
           "log_id": "sDXT6fTaACkCGHHEW6UpidrdUb2Mnota0zrt0LP1xC0=",
           "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEa4TAYlRRZLhZTlvKkgG6vy8Ze1WPmenM3RnFF/UojCsWLG50UkGC/mhIVUURy6Kfx1PE/134+oH6sMHbh6AC3Q==",
@@ -3669,6 +3693,85 @@
           "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEo5psphUD2SnYs40GW7/32j3LbqxWIquEYecGqI7NaJaUndirrHmhBwd+3iQEw75PLsU8WLkzxH2UH6GM4z+3/A==",
           "submission_url": "https://ct-2028h2-sunlight.sheca.com",
           "monitoring_url": "https://ct-2028h2-bucket.sheca.com",
+          "mmd": 60,
+          "temporal_interval": {
+            "start_inclusive": "2028-07-01T00:00:00Z",
+            "end_exclusive": "2029-01-01T00:00:00Z"
+          }
+        },
+        {
+          "description": "Xuhui 2027h1",
+          "log_id": "+RCtkkjO+gbIYcBDpWtIXH0wPmCX8DpDwu+WRLbI4f0=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEzN5kvInXz9Kc+K94MGGymBuiZXDDJ+mM7WexWHQc4fvHLIRZ2fUdYHP04yW1I9ffRTbri1/hAUsmlOuUWisJWQ==",
+          "submission_url": "https://ct-2027h1-sunlight-v2.sheca.com",
+          "monitoring_url": "https://ct-2027h1-bucket-v2.sheca.com",
+          "mmd": 60,
+          "temporal_interval": {
+            "start_inclusive": "2027-01-01T00:00:00Z",
+            "end_exclusive": "2027-07-01T00:00:00Z"
+          }
+        },
+        {
+          "description": "Xuhui 2027h2",
+          "log_id": "0M/eLFpfe4p5o4Ktgmjeipcfnz2VCxMKaLGGaMhwOCo=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEAlZ4njBMfR+/god6W9N/IArNB/J5BXPzsir/70EP2c1i6EncsIfBDQKOn+UD7esgyjRNTOQi86b4OgfsVD3NSQ==",
+          "submission_url": "https://ct-2027h2-sunlight-v2.sheca.com",
+          "monitoring_url": "https://ct-2027h2-bucket-v2.sheca.com",
+          "mmd": 60,
+          "temporal_interval": {
+            "start_inclusive": "2027-07-01T00:00:00Z",
+            "end_exclusive": "2028-01-01T00:00:00Z"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SSL.com",
+      "logs": [
+      ],
+      "tiled_logs": [
+        {
+          "description": "Apollo 2027h1",
+          "log_id": "bVLqboyjva5WKR2XpjBVWj1RTSOX0b7TBDE1kdclJz8=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEheHl9fk96mWRtpdnHJl9AuBX9JoCCCbCeNaieRvr2gedrBm6GkwFwR/l1xowqmh92Uh/J13p4whgNiNYI2ni9w==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2027h1",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2027h1",
+          "mmd": 60,
+          "temporal_interval": {
+            "start_inclusive": "2027-01-01T00:00:00Z",
+            "end_exclusive": "2027-07-01T00:00:00Z"
+          }
+        },
+        {
+          "description": "Apollo 2027h2",
+          "log_id": "Ub+Wl0hsGOo8dux9utzJxIvbrWyaN89zxMWtUWb/2gU=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEWksEJFuR9SQAulvRyoGynpq7Vidve53F0H33JnAyX5pro0oND6wAW9Nkn2kSY+deJmR/gm1Gg2n0OAVSs5vfsg==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2027h2",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2027h2",
+          "mmd": 60,
+          "temporal_interval": {
+            "start_inclusive": "2027-07-01T00:00:00Z",
+            "end_exclusive": "2028-01-01T00:00:00Z"
+          }
+        },
+        {
+          "description": "Apollo 2028h1",
+          "log_id": "RbLWUBLpjLFRPD6Qlm16X5G3wqnso3OO6GIER4BHjaU=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOG/kpuR9Vqy5AsdFem8e31vn9xpgQZ8VsMlIjF7BnLIM+yR1dn1Z59MurXTQo/hKuoLcJ5rlmEGNqNyFPES7MQ==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2028h1",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2028h1",
+          "mmd": 60,
+          "temporal_interval": {
+            "start_inclusive": "2028-01-01T00:00:00Z",
+            "end_exclusive": "2028-07-01T00:00:00Z"
+          }
+        },
+        {
+          "description": "Apollo 2028h2",
+          "log_id": "7UHICbnwnTEQRj4kGrXcpoOKtC8zO3b6BixxT5muFqo=",
+          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEXxK5dQrpRvs67Ht4U/WPXDeEwUw6KlmjF7JxvIkbsFUjGghsGrrlVq3SD2F3SVxJFZAHNoVU7g2zz61ygzaPtg==",
+          "submission_url": "https://log.apollo.ct.ssl.com/2028h2",
+          "monitoring_url": "https://mon.apollo.ct.ssl.com/2028h2",
           "mmd": 60,
           "temporal_interval": {
             "start_inclusive": "2028-07-01T00:00:00Z",
