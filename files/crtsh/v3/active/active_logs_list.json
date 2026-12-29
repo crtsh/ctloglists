@@ -1298,18 +1298,6 @@
       ],
       "tiled_logs": [
         {
-          "description": "Sycamore 2026h2",
-          "log_id": "bP5QGUOoXqkWvFLRM+TcyR7xQRx9JYQg0XOAnhgY6zo=",
-          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwR1FtiiMbpvxR+sIeiZ5JSCIDIdTAPh7OrpdchcrCcyNVDvNUq358pqJx2qdyrOI+EjGxZ7UiPcN3bL3Q99FqA==",
-          "submission_url": "https://log.sycamore.ct.letsencrypt.org/2026h2",
-          "monitoring_url": "https://mon.sycamore.ct.letsencrypt.org/2026h2",
-          "mmd": 60,
-          "temporal_interval": {
-            "start_inclusive": "2026-06-18T00:00:00Z",
-            "end_exclusive": "2026-12-17T00:00:00Z"
-          }
-        },
-        {
           "description": "Sycamore 2027h1",
           "log_id": "jspHC6zeavOiBrCkeoS3Rv4fxr+VPiXmm07kAkjzxug=",
           "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEWrGdYyZYB7teCS4K/oKIsbV0yVBSgjlOwO22OOCoA6Y252QhFzC8Wg7oVXVKqfkWaSaM/n+3pfCBf4BAkpdx8g==",
@@ -1356,19 +1344,6 @@
             "start_inclusive": "2028-06-14T00:00:00Z",
             "end_exclusive": "2028-12-20T00:00:00Z"
           }
-        },
-        {
-          "description": "Twig 2026h2",
-          "log_id": "xn2BnpPBLPrrX2WgTQja4wqOXCf7fRUc73xH4tXLHe0=",
-          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEKM7Fje9bHCZbaJj65sHgw1FBDjLwD5rgUawPYMz4U3u4+g2S6XOWcr5h2NtmGOgore78IpDsg/jsXh+FyeibUg==",
-          "submission_url": "https://log.twig.ct.letsencrypt.org/2026h2",
-          "monitoring_url": "https://mon.twig.ct.letsencrypt.org/2026h2",
-          "mmd": 60,
-          "temporal_interval": {
-            "start_inclusive": "2026-06-16T00:00:00Z",
-            "end_exclusive": "2026-12-15T00:00:00Z"
-          },
-          "log_type": "test"
         },
         {
           "description": "Twig 2027h1",
@@ -1421,18 +1396,6 @@
             "end_exclusive": "2028-12-19T00:00:00Z"
           },
           "log_type": "test"
-        },
-        {
-          "description": "Willow 2026h2",
-          "log_id": "qCbL4wrGNRJGUz/gZfFPGdluGQgTxB3ZbXkAsxI8VSc=",
-          "key": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEp8wH8R6zfM+UhsQq5un+lPdNTDkzcgkWLi1DwyqU6T00mtP5/CuGjvpw4mIz89I6KV5ZvhRHt5ZTF6qe24pqiA==",
-          "submission_url": "https://log.willow.ct.letsencrypt.org/2026h2",
-          "monitoring_url": "https://mon.willow.ct.letsencrypt.org/2026h2",
-          "mmd": 60,
-          "temporal_interval": {
-            "start_inclusive": "2026-06-17T00:00:00Z",
-            "end_exclusive": "2026-12-16T00:00:00Z"
-          }
         },
         {
           "description": "Willow 2027h1",
